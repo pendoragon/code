@@ -1,10 +1,10 @@
 module github.com/pendoragon/code/ebpf
 
-go 1.18
+go 1.25.0
 
 require (
-	github.com/cilium/ebpf v0.8.1
+	github.com/cilium/ebpf v0.22.0
 	github.com/google/pprof v0.0.0-20220509035851-59ca7ad80af3
 	github.com/iovisor/gobpf v0.2.0
-	golang.org/x/sys v0.1.0
+	golang.org/x/sys v0.43.0
 )
